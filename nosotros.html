@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros | Greentech Solutions</title>
+  <!-- Google Fonts: Outfit & Material Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Stylesheet compiled from SASS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Cabecera / Navegación -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Greentech Solutions Logo">
+        <span>Greentech</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-item">Inicio</a>
+        <a href="nosotros.html" class="nav-item active">Nosotros</a>
+        <a href="servicios.html" class="nav-item">Servicios</a>
+        <a href="blog.html" class="nav-item">Blog</a>
+        <a href="contacto.html" class="nav-item">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline btn-sm">Iniciar Sesión</a>
+        <a href="registro.html" class="btn btn-primary btn-sm">Registrarse</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación">
+        <span class="material-icons">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú Móvil -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" class="mobile-menu-item">Inicio</a>
+    <a href="nosotros.html" class="mobile-menu-item active">Nosotros</a>
+    <a href="servicios.html" class="mobile-menu-item">Servicios</a>
+    <a href="blog.html" class="mobile-menu-item">Blog</a>
+    <a href="contacto.html" class="mobile-menu-item">Contacto</a>
+    <div class="mobile-nav-actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Iniciar Sesión</a>
+      <a href="registro.html" class="btn btn-primary btn-sm">Registrarse</a>
+    </div>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main>
+    <!-- Hero Secundario -->
+    <section class="inner-hero">
+      <div class="container">
+        <h1>Sobre Nosotros</h1>
+        <p>Conoce la historia, la misión y los profesionales detrás de la revolución de la energía limpia.</p>
+      </div>
+    </section>
+
+    <!-- Misión, Visión e Historia -->
+    <section class="section">
+      <div class="container grid-2" style="align-items: center;">
+        <div>
+          <span class="badge" style="margin-bottom: 12px;">Nuestra Trayectoria</span>
+          <h2>Liderando la transición ecológica desde 2018</h2>
+          <p class="text-muted" style="margin-bottom: 20px;">
+            Greentech Solutions nació con una idea simple pero ambiciosa: fusionar la tecnología digital de última generación con los recursos renovables del planeta. Lo que comenzó como un pequeño laboratorio de I+D en Madrid es hoy una de las consultoras ecológicas más influyentes de Europa.
+          </p>
+          <p class="text-muted">
+            Diseñamos sistemas avanzados que no solo ayudan a preservar el planeta, sino que reducen significativamente los gastos operativos comerciales, demostrando que la sostenibilidad ambiental también es rentable.
+          </p>
+        </div>
+
+        <div class="grid" style="gap: 20px;">
+          <div class="card" style="padding: 24px;">
+            <div style="display: flex; gap: 16px; align-items: flex-start;">
+              <span class="material-icons text-primary" style="font-size: 2rem;">rocket_launch</span>
+              <div>
+                <h4 style="margin-bottom: 6px;">Nuestra Misión</h4>
+                <p class="text-muted" style="font-size: 0.95rem;">Empoderar a empresas e individuos con tecnología avanzada para lograr la neutralidad de carbono de forma sencilla y eficiente.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="card" style="padding: 24px;">
+            <div style="display: flex; gap: 16px; align-items: flex-start;">
+              <span class="material-icons text-secondary" style="font-size: 2rem;">visibility</span>
+              <div>
+                <h4 style="margin-bottom: 6px;">Nuestra Visión</h4>
+                <p class="text-muted" style="font-size: 0.95rem;">Ser el principal referente mundial en integración tecnológica sostenible, impulsando ciudades inteligentes autosuficientes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nuestros Valores -->
+    <section class="section" style="background-color: #ffffff; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+      <div class="container">
+        <div class="text-center" style="max-width: 600px; margin: 0 auto 50px;">
+          <span class="badge badge-secondary" style="margin-bottom: 12px;">Cultura Greentech</span>
+          <h2>Valores que guían nuestro rumbo</h2>
+        </div>
+
+        <div class="grid-4">
+          <div class="text-center">
+            <span class="material-icons text-primary" style="font-size: 2.5rem; margin-bottom: 16px;">energy_savings_leaf</span>
+            <h4>Sostenibilidad Radical</h4>
+            <p class="text-muted" style="font-size: 0.9rem;">Cada decisión, código e instalación que realizamos prioriza el impacto ambiental positivo a largo plazo.</p>
+          </div>
+          <div class="text-center">
+            <span class="material-icons text-secondary" style="font-size: 2.5rem; margin-bottom: 16px;">memory</span>
+            <h4>Innovación Constante</h4>
+            <p class="text-muted" style="font-size: 0.9rem;">Aplicamos las últimas investigaciones de IA, sensores IoT y micro-redes para mantenernos a la vanguardia.</p>
+          </div>
+          <div class="text-center">
+            <span class="material-icons text-primary" style="font-size: 2.5rem; margin-bottom: 16px;">handshake</span>
+            <h4>Integridad e Impacto</h4>
+            <p class="text-muted" style="font-size: 0.9rem;">Garantizamos transparencia absoluta en el cálculo del retorno de inversión y reducción de CO₂.</p>
+          </div>
+          <div class="text-center">
+            <span class="material-icons text-secondary" style="font-size: 2.5rem; margin-bottom: 16px;">people</span>
+            <h4>Diversidad e Inclusión</h4>
+            <p class="text-muted" style="font-size: 0.9rem;">Creemos que los problemas ambientales más complejos se resuelven mejor con equipos diversos y multiculturales.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Equipo -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center" style="max-width: 600px; margin: 0 auto 50px;">
+          <span class="badge" style="margin-bottom: 12px;">Talento Humano</span>
+          <h2>Equipo Directivo</h2>
+          <p class="text-muted">Un grupo apasionado de científicos, ingenieros y desarrolladores comprometidos con la causa climática.</p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Miembro 1 (Dra. Sarah Jensen, con foto perfil real) -->
+          <div class="card text-center" style="padding: 30px 20px;">
+            <img src="img/foto-perfil.jpg" alt="Dra. Sarah Jensen" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 auto 20px; border: 3px solid #10b981;">
+            <h3>Dra. Sarah Jensen</h3>
+            <span class="badge" style="margin-bottom: 15px;">Directora de I+D</span>
+            <p class="text-muted" style="font-size: 0.95rem; line-height: 1.5;">Doctora en Ingeniería Energética, investiga la aplicación de IA en la gestión inteligente de consumos de red.</p>
+          </div>
+
+          <!-- Miembro 2 -->
+          <div class="card text-center" style="padding: 30px 20px;">
+            <div style="width: 120px; height: 120px; border-radius: 50%; background-color: #e2e8f0; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; border: 3px solid #0ea5e9;">
+              <span class="material-icons text-secondary" style="font-size: 3.5rem;">engineering</span>
+            </div>
+            <h3>Ing. Marc Dubois</h3>
+            <span class="badge badge-secondary" style="margin-bottom: 15px;">Director de Operaciones</span>
+            <p class="text-muted" style="font-size: 0.95rem; line-height: 1.5;">Especialista en proyectos de infraestructura masivos, lidera la implementación de sistemas solares y eólicos.</p>
+          </div>
+
+          <!-- Miembro 3 -->
+          <div class="card text-center" style="padding: 30px 20px;">
+            <div style="width: 120px; height: 120px; border-radius: 50%; background-color: #e2e8f0; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; border: 3px solid #10b981;">
+              <span class="material-icons text-primary" style="font-size: 3.5rem;">admin_panel_settings</span>
+            </div>
+            <h3>Elena Rostova</h3>
+            <span class="badge" style="margin-bottom: 15px;">Directora Legal y RSE</span>
+            <p class="text-muted" style="font-size: 0.95rem; line-height: 1.5;">Garantiza que todos los proyectos cumplan rigurosamente con las normativas locales e internacionales de descarbonización.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página / Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="margin-bottom: 20px; color: #ffffff;">
+          <img src="img/logo.png" alt="Greentech Solutions Logo">
+          <span>Greentech</span>
+        </a>
+        <p>Soluciones ecológicas e inteligentes que transforman el uso de la energía. Liderando la transición hacia la sostenibilidad planetaria.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><span class="material-icons" style="font-size: 1.2rem;">public</span></a>
+          <a href="#" aria-label="Twitter"><span class="material-icons" style="font-size: 1.2rem;">language</span></a>
+          <a href="#" aria-label="LinkedIn"><span class="material-icons" style="font-size: 1.2rem;">business</span></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Enlaces Rápidos</h4>
+        <div class="footer-links">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="blog.html">Blog</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <div class="footer-links">
+          <a href="servicio-solar.html">Energía Solar</a>
+          <a href="servicio-auditoria.html">Auditoría Energética</a>
+          <a href="servicios.html">Optimización de Consumo</a>
+          <a href="servicios.html">Desarrollo Sostenible</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="footer-contact">
+          <div class="contact-item">
+            <span class="material-icons">place</span>
+            <span>Av. de la Tecnología 450, Piso 3, Parque Tecnológico, España</span>
+          </div>
+          <div class="contact-item">
+            <span class="material-icons">phone</span>
+            <span>+34 912 345 678</span>
+          </div>
+          <div class="contact-item">
+            <span class="material-icons">email</span>
+            <span>info@greentechsolutions.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Greentech Solutions. Todos los derechos reservados. Diseñado para fines educativos.</p>
+      <div class="footer-bottom-links">
+        <a href="aviso-legal.html">Aviso Legal y Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrarse | Greentech Solutions</title>
+  <!-- Google Fonts: Outfit & Material Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Stylesheet compiled from SASS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Cabecera / Navegación -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Greentech Solutions Logo">
+        <span>Greentech</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-item">Inicio</a>
+        <a href="nosotros.html" class="nav-item">Nosotros</a>
+        <a href="servicios.html" class="nav-item">Servicios</a>
+        <a href="blog.html" class="nav-item">Blog</a>
+        <a href="contacto.html" class="nav-item">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline btn-sm">Iniciar Sesión</a>
+        <a href="registro.html" class="btn btn-primary btn-sm active">Registrarse</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación">
+        <span class="material-icons">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú Móvil -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" class="mobile-menu-item">Inicio</a>
+    <a href="nosotros.html" class="mobile-menu-item">Nosotros</a>
+    <a href="servicios.html" class="mobile-menu-item">Servicios</a>
+    <a href="blog.html" class="mobile-menu-item">Blog</a>
+    <a href="contacto.html" class="mobile-menu-item">Contacto</a>
+    <div class="mobile-nav-actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Iniciar Sesión</a>
+      <a href="registro.html" class="btn btn-primary btn-sm active">Registrarse</a>
+    </div>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- Contenedor Auth principal -->
+  <main class="auth-wrapper">
+    <div class="auth-card" style="max-width: 500px;">
+      <h2>Crear una Cuenta</h2>
+      <p class="auth-subtitle">Regístrate para comenzar a medir y optimizar tu consumo eléctrico. ¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+      
+      <form action="#" method="POST">
+        <div class="form-group">
+          <label class="form-label" for="fullname">Nombre y Apellidos</label>
+          <input class="form-control" type="text" id="fullname" name="fullname" required placeholder="Ej. Ana Gómez">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="email">Email Corporativo</label>
+          <input class="form-control" type="email" id="email" name="email" required placeholder="correo@empresa.com">
+        </div>
+
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="form-label" for="password">Contraseña</label>
+            <input class="form-control" type="password" id="password" name="password" required placeholder="••••••••">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="confirm_password">Repetir Contraseña</label>
+            <input class="form-control" type="password" id="confirm_password" name="confirm_password" required placeholder="••••••••">
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom: 25px;">
+          <label class="form-check">
+            <input type="checkbox" required>
+            <span>Acepto las <a href="aviso-legal.html" style="color: #10b981; font-weight: 500;">políticas de privacidad</a> y los <a href="aviso-legal.html" style="color: #10b981; font-weight: 500;">términos de servicio</a>.</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Registrar mi Cuenta</button>
+
+        <div class="auth-divider">o regístrate con</div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+          <button type="button" class="btn btn-outline btn-sm" style="display: flex; justify-content: center; gap: 8px;">
+            <span class="material-icons" style="font-size: 1rem; color: #d32f2f;">g_mobiledata</span> Google
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" style="display: flex; justify-content: center; gap: 8px;">
+            <span class="material-icons" style="font-size: 1rem; color: #0f172a;">business</span> Corporativo
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Pie de Página / Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="margin-bottom: 20px; color: #ffffff;">
+          <img src="img/logo.png" alt="Greentech Solutions Logo">
+          <span>Greentech</span>
+        </a>
+        <p>Soluciones ecológicas e inteligentes que transforman el uso de la energía. Liderando la transición hacia la sostenibilidad planetaria.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><span class="material-icons" style="font-size: 1.2rem;">public</span></a>
+          <a href="#" aria-label="Twitter"><span class="material-icons" style="font-size: 1.2rem;">language</span></a>
+          <a href="#" aria-label="LinkedIn"><span class="material-icons" style="font-size: 1.2rem;">business</span></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Enlaces Rápidos</h4>
+        <div class="footer-links">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="blog.html">Blog</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <div class="footer-links">
+          <a href="servicio-solar.html">Energía Solar</a>
+          <a href="servicio-auditoria.html">Auditoría Energética</a>
+          <a href="servicios.html">Optimización de Consumo</a>
+          <a href="servicios.html">Desarrollo Sostenible</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="footer-contact">
+          <div class="contact-item">
+            <span class="material-icons">place</span>
+            <span>Av. de la Tecnología 450, Piso 3, Parque Tecnológico, España</span>
+          </div>
+          <div class="contact-item">
+            <span class="material-icons">phone</span>
+            <span>+34 912 345 678</span>
+          </div>
+          <div class="contact-item">
+            <span class="material-icons">email</span>
+            <span>info@greentechsolutions.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Greentech Solutions. Todos los derechos reservados. Diseñado para fines educativos.</p>
+      <div class="footer-bottom-links">
+        <a href="aviso-legal.html">Aviso Legal y Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>

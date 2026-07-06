@@ -1,0 +1,14 @@
+{
+  "name": "greentech-solutions",
+  "version": "1.0.0",
+  "description": "Greentech Solutions - Entregable 5",
+  "main": "index.html",
+"scripts": {
+    "sass": "sass --watch sass/main.scss css/style.css",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "sass": "1.77.8",
+    "vite": "^8.1.3"
+  }
+}

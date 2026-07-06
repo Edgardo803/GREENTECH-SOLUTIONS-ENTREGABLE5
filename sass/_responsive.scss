@@ -1,0 +1,54 @@
+@import 'variables';
+
+// Clases de Visibilidad Responsiva
+.hide-on-mobile {
+  @media(max-width: $breakpoint-tablet) {
+    display: none !important;
+  }
+}
+
+.hide-on-tablet {
+  @media(max-width: $breakpoint-desktop) {
+    display: none !important;
+  }
+}
+
+.show-on-mobile {
+  display: none !important;
+  @media(max-width: $breakpoint-tablet) {
+    display: block !important;
+  }
+}
+
+.show-on-tablet {
+  display: none !important;
+  @media(max-width: $breakpoint-desktop) {
+    display: block !important;
+  }
+}
+
+// Ajustes globales de espaciado y tipografía en pantallas pequeñas
+@media(max-width: $breakpoint-tablet) {
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+}
+
+// Ajustes para pantallas extra grandes
+@media(min-width: $breakpoint-large) {
+  .hero-content {
+    max-width: 700px;
+  }
+}

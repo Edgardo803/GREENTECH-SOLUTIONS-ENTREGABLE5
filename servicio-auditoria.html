@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auditoría Energética | Greentech Solutions</title>
+  <!-- Google Fonts: Outfit & Material Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Stylesheet compiled from SASS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Cabecera / Navegación -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Greentech Solutions Logo">
+        <span>Greentech</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-item">Inicio</a>
+        <a href="nosotros.html" class="nav-item">Nosotros</a>
+        <a href="servicios.html" class="nav-item active">Servicios</a>
+        <a href="blog.html" class="nav-item">Blog</a>
+        <a href="contacto.html" class="nav-item">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline btn-sm">Iniciar Sesión</a>
+        <a href="registro.html" class="btn btn-primary btn-sm">Registrarse</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación">
+        <span class="material-icons">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú Móvil -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" class="mobile-menu-item">Inicio</a>
+    <a href="nosotros.html" class="mobile-menu-item">Nosotros</a>
+    <a href="servicios.html" class="mobile-menu-item active">Servicios</a>
+    <a href="blog.html" class="mobile-menu-item">Blog</a>
+    <a href="contacto.html" class="mobile-menu-item">Contacto</a>
+    <div class="mobile-nav-actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Iniciar Sesión</a>
+      <a href="registro.html" class="btn btn-primary btn-sm">Registrarse</a>
+    </div>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main>
+    <!-- Hero Secundario -->
+    <section class="inner-hero">
+      <div class="container">
+        <span class="badge badge-secondary" style="margin-bottom: 12px;">Servicio Destacado</span>
+        <h1>Auditoría y Eficiencia Energética</h1>
+        <p>Analizamos y diagnosticamos científicamente el comportamiento energético de tu infraestructura para eliminar el desperdicio y certificar tu negocio.</p>
+      </div>
+    </section>
+
+    <!-- Detalle del Servicio e Imagen -->
+    <section class="section">
+      <div class="container grid-2" style="align-items: center;">
+        <div>
+          <img src="img/servicios2.jpg" alt="Auditoría Energética Greentech Solutions" style="border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+        </div>
+        <div>
+          <h2>Identifica y corrige ineficiencias críticas</h2>
+          <p class="text-muted" style="margin-top: 15px; margin-bottom: 20px;">
+            El despilfarro de energía suele pasar desapercibido debido a motores obsoletos, aislamientos térmicos defectuosos o picos reactivos invisibles en las líneas eléctricas. A través de nuestras auditorías energéticas oficiales (conforme a la directiva europea), localizamos estas anomalías y estructuramos un plan de modernización por fases.
+          </p>
+          
+          <h3 style="margin-top: 30px; font-size: 1.25rem;">Nuestras Técnicas de Inspección:</h3>
+          <ul class="text-muted" style="margin-top: 15px; padding-left: 20px; list-style-type: disc; font-size: 0.95rem;">
+            <li style="margin-bottom: 10px;"><strong>Termografía Infrarroja:</strong> Escaneo exterior e interior de fachadas y tabiquerías para detectar puentes térmicos.</li>
+            <li style="margin-bottom: 10px;"><strong>Analizadores de Red Eléctrica:</strong> Instalación de medidores temporales en los cuadros principales para registrar distorsión armónica y factor de potencia.</li>
+            <li style="margin-bottom: 10px;"><strong>Estudio de Climatización (HVAC):</strong> Evaluación del rendimiento operativo de calderas, enfriadoras y sistemas de distribución de aire.</li>
+            <li><strong>Cálculo de Huella de Carbono:</strong> Cuantificación exacta de las toneladas de gases de efecto invernadero para reportes de RSE.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fases de la Auditoría -->
+    <section class="section" style="background-color: #ffffff; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+      <div class="container">
+        <h2 class="text-center" style="margin-bottom: 50px;">¿Cómo es el proceso de Auditoría?</h2>
+        <div class="grid-3">
+          <div class="card" style="padding: 30px;">
+            <div style="display: flex; gap: 16px; align-items: flex-start; margin-bottom: 16px;">
+              <span class="badge" style="border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; padding: 0;">1</span>
+              <h4 style="margin-top: 4px;">Recopilación de Datos</h4>
+            </div>
+            <p class="text-muted" style="font-size: 0.9rem;">Analizamos tus facturas de electricidad, gas y agua de los últimos 24 meses junto con los planos arquitectónicos y diagramas unifilares.</p>
+          </div>
+          
+          <div class="card" style="padding: 30px;">
+            <div style="display: flex; gap: 16px; align-items: flex-start; margin-bottom: 16px;">
+              <span class="badge badge-secondary" style="border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; padding: 0;">2</span>
+              <h4 style="margin-top: 4px;">Visita Técnica In Situ</h4>
+            </div>
+            <p class="text-muted" style="font-size: 0.9rem;">Nuestros ingenieros acreditados visitan las instalaciones equipados con analizadores de gases, luxómetros y cámaras térmicas de alta definición.</p>
+          </div>
+
+          <div class="card" style="padding: 30px;">
+            <div style="display: flex; gap: 16px; align-items: flex-start; margin-bottom: 16px;">
+              <span class="badge" style="border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; padding: 0;">3</span>
+              <h4 style="margin-top: 4px;">Entrega de Reporte Oficial</h4>
+            </div>
+            <p class="text-muted" style="font-size: 0.9rem;">Te presentamos el informe final con los ahorros detectados, el presupuesto detallado de mejoras y el cálculo del retorno de inversión (ROI).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulario de Consulta Especializado -->
+    <section class="section">
+      <div class="container" style="max-width: 600px;">
+        <div class="card">
+          <h2 class="text-center" style="margin-bottom: 10px;">Solicita tu Auditoría Corporativa</h2>
+          <p class="text-muted text-center" style="margin-bottom: 30px; font-size: 0.95rem;">Contacta con nosotros para programar una visita técnica preliminar y recibir información de subvenciones estatales activas.</p>
+          
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label class="form-label" for="nombre_empresa">Nombre de la Empresa</label>
+              <input class="form-control" type="text" id="nombre_empresa" name="nombre_empresa" required placeholder="Ej. Soluciones Logísticas S.L.">
+            </div>
+
+            <div class="grid-2">
+              <div class="form-group">
+                <label class="form-label" for="persona_contacto">Persona de Contacto</label>
+                <input class="form-control" type="text" id="persona_contacto" name="persona_contacto" required placeholder="Ej. Carlos Martínez">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="telefono">Teléfono</label>
+                <input class="form-control" type="tel" id="telefono" name="telefono" required placeholder="Ej. +34 600 000 000">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="superficie">Superficie Aproximada de las Instalaciones (m²)</label>
+              <input class="form-control" type="number" id="superficie" name="superficie" required placeholder="Ej. 1200" min="50">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="mensaje">Detalles Adicionales (Opcional)</label>
+              <textarea class="form-control" id="mensaje" name="mensaje" placeholder="Describe brevemente tu sector de actividad y principales consumos..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Enviar Consulta Técnica</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página / Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="margin-bottom: 20px; color: #ffffff;">
+          <img src="img/logo.png" alt="Greentech Solutions Logo">
+          <span>Greentech</span>
+        </a>
+        <p>Soluciones ecológicas e inteligentes que transforman el uso de la energía. Liderando la transición hacia la sostenibilidad planetaria.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><span class="material-icons" style="font-size: 1.2rem;">public</span></a>
+          <a href="#" aria-label="Twitter"><span class="material-icons" style="font-size: 1.2rem;">language</span></a>
+          <a href="#" aria-label="LinkedIn"><span class="material-icons" style="font-size: 1.2rem;">business</span></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Enlaces Rápidos</h4>
+        <div class="footer-links">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="blog.html">Blog</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <div class="footer-links">
+          <a href="servicio-solar.html">Energía Solar</a>
+          <a href="servicio-auditoria.html">Auditoría Energética</a>
+          <a href="servicios.html">Optimización de Consumo</a>
+          <a href="servicios.html">Desarrollo Sostenible</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="footer-contact">
+          <div class="contact-item">
+            <span class="material-icons">place</span>
+            <span>Av. de la Tecnología 450, Piso 3, Parque Tecnológico, España</span>
+          </div>
+          <div class="contact-item">
+            <span class="material-icons">phone</span>
+            <span>+34 912 345 678</span>
+          </div>
+          <div class="contact-item">
+            <span class="material-icons">email</span>
+            <span>info@greentechsolutions.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Greentech Solutions. Todos los derechos reservados. Diseñado para fines educativos.</p>
+      <div class="footer-bottom-links">
+        <a href="aviso-legal.html">Aviso Legal y Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>

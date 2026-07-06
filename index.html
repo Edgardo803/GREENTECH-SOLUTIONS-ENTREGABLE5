@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greentech Solutions | Tecnología Sostenible de Vanguardia</title>
+  <!-- Google Fonts: Outfit & Material Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Stylesheet compiled from SASS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Cabecera / Navegación -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Greentech Solutions Logo">
+        <span>Greentech</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-item active">Inicio</a>
+        <a href="nosotros.html" class="nav-item">Nosotros</a>
+        <a href="servicios.html" class="nav-item">Servicios</a>
+        <a href="blog.html" class="nav-item">Blog</a>
+        <a href="contacto.html" class="nav-item">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline btn-sm">Iniciar Sesión</a>
+        <a href="registro.html" class="btn btn-primary btn-sm">Registrarse</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación">
+        <span class="material-icons">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú Móvil -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" class="mobile-menu-item active">Inicio</a>
+    <a href="nosotros.html" class="mobile-menu-item">Nosotros</a>
+    <a href="servicios.html" class="mobile-menu-item">Servicios</a>
+    <a href="blog.html" class="mobile-menu-item">Blog</a>
+    <a href="contacto.html" class="mobile-menu-item">Contacto</a>
+    <div class="mobile-nav-actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Iniciar Sesión</a>
+      <a href="registro.html" class="btn btn-primary btn-sm">Registrarse</a>
+    </div>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main>
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="badge badge-secondary" style="margin-bottom: 20px;">Líderes en Eco-Innovación</span>
+          <h1>Impulsando el futuro con energía inteligente</h1>
+          <p>Desarrollamos soluciones tecnológicas de vanguardia para optimizar el consumo de energía y reducir la huella de carbono en corporaciones y hogares modernos.</p>
+          <div class="hero-buttons">
+            <a href="servicios.html" class="btn btn-primary btn-lg">Explorar Servicios</a>
+            <a href="contacto.html" class="btn btn-white btn-lg">Solicitar Auditoría</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Estadísticas -->
+    <section class="stats-section">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <h3>150+</h3>
+          <p>Proyectos Finalizados</p>
+        </div>
+        <div class="stat-item">
+          <h3>45k</h3>
+          <p>Tn CO₂ Evitadas</p>
+        </div>
+        <div class="stat-item">
+          <h3>98%</h3>
+          <p>Clientes Satisfechos</p>
+        </div>
+        <div class="stat-item">
+          <h3>12+</h3>
+          <p>Premios de Innovación</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Valores y Propuesta de Valor -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center" style="max-width: 600px; margin: 0 auto 50px;">
+          <span class="badge" style="margin-bottom: 12px;">¿Por qué Greentech?</span>
+          <h2>Tecnología de punta al servicio del planeta</h2>
+          <p class="text-muted">Integramos ingeniería avanzada, inteligencia artificial y energías renovables para construir un modelo operativo de negocio circular y sostenible.</p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Tarjeta 1 -->
+          <div class="card">
+            <span class="material-icons text-primary" style="font-size: 2.5rem; margin-bottom: 20px;">wb_sunny</span>
+            <h3>Energía Solar Inteligente</h3>
+            <p class="text-muted" style="margin-bottom: 20px;">Instalaciones de paneles solares fotovoltaicos auto-optimizados que reducen hasta un 70% la factura eléctrica.</p>
+            <a href="servicio-solar.html" class="btn btn-outline btn-sm" style="width: 100%;">Saber más</a>
+          </div>
+          <!-- Tarjeta 2 -->
+          <div class="card">
+            <span class="material-icons text-secondary" style="font-size: 2.5rem; margin-bottom: 20px;">query_stats</span>
+            <h3>Auditoría de Eficiencia</h3>
+            <p class="text-muted" style="margin-bottom: 20px;">Analizamos en detalle el patrón de consumo energético de tu empresa y diseñamos un plan de acción correctivo.</p>
+            <a href="servicio-auditoria.html" class="btn btn-outline btn-sm" style="width: 100%;">Saber más</a>
+          </div>
+          <!-- Tarjeta 3 -->
+          <div class="card">
+            <span class="material-icons text-primary" style="font-size: 2.5rem; margin-bottom: 20px;">eco</span>
+            <h3>Desarrollo Sostenible</h3>
+            <p class="text-muted" style="margin-bottom: 20px;">Diseñamos infraestructuras corporativas con materiales ecológicos y automatización inteligente del clima e iluminación.</p>
+            <a href="servicios.html" class="btn btn-outline btn-sm" style="width: 100%;">Saber más</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección del Blog Destacado -->
+    <section class="section" style="background-color: #ffffff; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+      <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 50px; flex-wrap: wrap; gap: 20px;">
+          <div>
+            <span class="badge badge-secondary" style="margin-bottom: 12px;">Eco-Actualidad</span>
+            <h2>Últimas publicaciones del blog</h2>
+          </div>
+          <a href="blog.html" class="btn btn-outline">Ver todas las entradas</a>
+        </div>
+
+        <div class="grid-2">
+          <!-- Post 1 -->
+          <article class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+            <div class="card-img-wrapper" style="margin: 0; aspect-ratio: 16 / 10;">
+              <img src="img/servicios1.jpg" alt="Futuro de las Redes Eléctricas Inteligentes">
+            </div>
+            <div style="padding: 30px;">
+              <span class="badge" style="margin-bottom: 12px;">Innovación</span>
+              <h3 style="margin-bottom: 12px;"><a href="blog-post-1.html">El futuro de las redes eléctricas inteligentes en entornos urbanos</a></h3>
+              <p class="text-muted" style="margin-bottom: 20px; font-size: 0.95rem;">Exploramos cómo las Smart Grids revolucionarán la distribución de energía limpia en las megaciudades modernas utilizando machine learning.</p>
+              <div style="display: flex; align-items: center; justify-content: space-between; font-size: 0.85rem; color: #64748b;">
+                <span>03 Julio, 2026</span>
+                <span>Por Dra. Sarah Jensen</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Post 2 -->
+          <article class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+            <div class="card-img-wrapper" style="margin: 0; aspect-ratio: 16 / 10;">
+              <img src="img/servicios2.jpg" alt="Inteligencia Artificial y Eficiencia Energética">
+            </div>
+            <div style="padding: 30px;">
+              <span class="badge" style="margin-bottom: 12px;">Sostenibilidad</span>
+              <h3 style="margin-bottom: 12px;"><a href="blog-post-2.html">Cómo la inteligencia artificial optimiza el consumo de energía comercial</a></h3>
+              <p class="text-muted" style="margin-bottom: 20px; font-size: 0.95rem;">El análisis en tiempo real de cargas de climatización reduce costes operativos y minimiza las emisiones de CO₂ en oficinas.</p>
+              <div style="display: flex; align-items: center; justify-content: space-between; font-size: 0.85rem; color: #64748b;">
+                <span>28 Junio, 2026</span>
+                <span>Por Dra. Sarah Jensen</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Llamada a la Acción (CTA) -->
+    <section class="section" style="background: linear-gradient(135deg, #10b981 0%, #0ea5e9 100%); color: #ffffff;">
+      <div class="container text-center" style="max-width: 700px;">
+        <h2 style="color: #ffffff; margin-bottom: 20px; font-size: 2.25rem;">¿Listo para hacer tu negocio más sostenible?</h2>
+        <p style="color: rgba(255,255,255,0.9); margin-bottom: 35px; font-size: 1.1rem;">Nuestros ingenieros analizan tu consumo energético sin ningún costo de consultoría inicial. Obtén tu reporte detallado de mejoras potenciales.</p>
+        <a href="contacto.html" class="btn btn-white btn-lg">Solicitar Estudio Gratuito</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página / Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="margin-bottom: 20px; color: #ffffff;">
+          <img src="img/logo.png" alt="Greentech Solutions Logo">
+          <span>Greentech</span>
+        </a>
+        <p>Soluciones ecológicas e inteligentes que transforman el uso de la energía. Liderando la transición hacia la sostenibilidad planetaria.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><span class="material-icons" style="font-size: 1.2rem;">public</span></a>
+          <a href="#" aria-label="Twitter"><span class="material-icons" style="font-size: 1.2rem;">language</span></a>
+          <a href="#" aria-label="LinkedIn"><span class="material-icons" style="font-size: 1.2rem;">business</span></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Enlaces Rápidos</h4>
+        <div class="footer-links">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="blog.html">Blog</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <div class="footer-links">
+          <a href="servicio-solar.html">Energía Solar</a>
+          <a href="servicio-auditoria.html">Auditoría Energética</a>
+          <a href="servicios.html">Optimización de Consumo</a>
+          <a href="servicios.html">Desarrollo Sostenible</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="footer-contact">
+          <div class="contact-item">
+            <span class="material-icons">place</span>
+            <span>Av. de la Tecnología 450, Piso 3, Parque Tecnológico, España</span>
+          </div>
+          <div class="contact-item">
+            <span class="material-icons">phone</span>
+            <span>+34 912 345 678</span>
+          </div>
+          <div class="contact-item">
+            <span class="material-icons">email</span>
+            <span>info@greentechsolutions.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Greentech Solutions. Todos los derechos reservados. Diseñado para fines educativos.</p>
+      <div class="footer-bottom-links">
+        <a href="aviso-legal.html">Aviso Legal y Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
